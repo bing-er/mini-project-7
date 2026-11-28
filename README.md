@@ -183,3 +183,6 @@ mini-project-7/
 └── README.md                                             # This file
 ```
 
+## Roboflow credentials
+
+Dataset download cells read `ROBOFLOW_API_KEY` from the environment, or ask for it using a hidden prompt. Use your own authorized Roboflow key. Do not paste keys into notebook source, saved outputs, screenshots, or commits.
